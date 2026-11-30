@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@b4ffde65f43974241556e3740474545000443e06
+        uses: actions/checkout@v4
 
       # 1. Markdown Linting
       - name: Markdown Linting
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@b4ffde65f43974241556e3740474545000443e06
+        uses: actions/checkout@v4
 
       - name: Set up Python
         uses: actions/setup-python@v5
